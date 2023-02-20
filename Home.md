@@ -8,11 +8,11 @@ Use case of this application is as follows:
 4) Doctor can validate the request and confirm the request.
 
 Technologies used in application:
-Spring boot
-JSP
-Hibernate
-MySql
-HTML
-CSS
-Bootstrap
-Spring Security
+Spring boot,
+JSP,
+Hibernate,
+MySql,
+HTML,
+CSS,
+Bootstrap,
+Spring Security.
